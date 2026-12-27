@@ -56,6 +56,11 @@ Sydney Opera House.
 
 <img src="docs/oceania.png" width="400" alt="Oceania, the Sydney Opera House">
 
+## 3D ending
+After level 50, the journey closes with a 3D animated scene. You can also watch it with the password **SPLAT**.
+
+<img src="docs/ending-1.png" width="400" alt="3D ending, flying over the Giza Pyramids and the Taj Mahal"> <img src="docs/ending-2.png" width="400" alt="3D ending, the final scene">
+
 ## Rules
 
 Pop every bubble before the time runs out. Touching a bubble or running out of time costs a life. You start with 3 lives.
@@ -94,6 +99,7 @@ A new password appears each time you reach another continent. Choose **PASSWORD*
 | **PASTA** | Europe, level 22 |
 | **STATE** | Americas, level 40 |
 | **LEAPS** | Oceania, level 48 |
+| **SPLAT** | The 3D ending |
 
 Change a letter with ↑ ↓, move with ← →, confirm with **START** (**B** goes back).
 
