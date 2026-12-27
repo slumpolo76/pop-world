@@ -19,7 +19,13 @@ Version 0.5 · a homebrew by GBA Revive Project</p>
 - Combos of up to ×8, food, gems and flying bonuses
 - Ladders, platforms and breakable crystals, with hidden 1-Ups
 - 5-letter passwords to restart from each continent
-- 3D animated intro and ending
+- 3D animated intro
+- **Stunning 3D ending**, with its own music
+  <details>
+  <summary>Spoiler: how to watch it</summary>
+
+  Clear all 50 levels, or choose **PASSWORD** in the menu and enter **SPLAT**.
+  </details>
 - Two music tracks and sound effects
 - HOW TO PLAY and INFO screens
 
@@ -88,7 +94,6 @@ A new password appears each time you reach another continent. Choose **PASSWORD*
 | **PASTA** | Europe, level 22 |
 | **STATE** | Americas, level 40 |
 | **LEAPS** | Oceania, level 48 |
-| **SPLAT** | The ending |
 
 Change a letter with ↑ ↓, move with ← →, confirm with **START** (**B** goes back).
 
