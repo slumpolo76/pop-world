@@ -1,0 +1,12 @@
+I livelli sono in levels.json (240x160, pavimento a y=160, size 4 = 32 pixel, 3 = 24, 2 = 16, 1 = 8; 5 = speciale da 48,
+x delle scale al centro). tools/level.py li adatta al gioco: griglia da 8 pixel e altezza ridotta da 160 a 136, perche' sotto c'e' il punteggio.
+Campi facoltativi aggiunti:
+  start_x      dove parte la protagonista (altrimenti lo sceglie level.py dove non le cade addosso una bolla)
+  events       [{"time": secondi, "what": nome}]  massimo 6; se manca vengono scelti in automatico
+               apple cherry melon banana grapes corn donut coffee icecream / bird cash astronaut
+  springs      [x, ...] pedane elastiche a terra        spikes  [x, ...] spuntoni a terra
+  bricks       [{"x","y","oneup"}] mattoni 16x16        glass   [{"x","y"}] vetri 16x16
+  oneup_pop    la N-esima bolla scoppiata puo' lasciare un 1-Up (se manca: un livello su tre)
+"destructible" = cristallo sottile 16x8, un colpo, 500 punti.
+Quanti livelli usare: COUNT in tools/level.py. Continenti e password: tools/world.py.
+vx: dalla 0.5 la velocita' dipende da grandezza e livello, e la vx la corregge in rapporto a quella tipica (1.2 al livello 1, 1.7 dal 41). size 0 non si usa piu'.
